@@ -1,0 +1,11 @@
+{
+  "spec": "1",
+  "name": "极速减肥计划",
+  "version": "1.0.0",
+  "category": "健康",
+  "tags": ["减脂", "热量记录", "体重追踪"],
+  "summary": "拍照记餐，实时看热量缺口和剩余可吃额度",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "sources": []
+}
